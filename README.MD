@@ -1,10 +1,10 @@
-# 🥖 NIKOS-PAN — Sistema de Gestión Integral
+#  NIKOS-PAN — Sistema de Gestión Integral
 
 Sistema de información y plataforma web desarrollada para optimizar la gestión operativa, control de pedidos, inventario y ventas de la panadería *Nikos Pan*.
 
 ---
 
-## 📋 Descripción del Sistema
+##  Descripción del Sistema
 
 *NIKOS-PAN* centraliza los procesos clave del negocio mediante una arquitectura organizada y escalable, permitiendo reducir errores manuales, mejorar los tiempos de atención y mantener trazabilidad sobre productos, clientes y transacciones diarias.
 
@@ -16,17 +16,17 @@ Sistema de información y plataforma web desarrollada para optimizar la gestión
 
 ---
 
-## 👥 Integrantes del Equipo
+##  Integrantes del Equipo
 
 | Nombre Completo | Rol en el Proyecto | Usuario de GitHub |
 | :--- | :--- | :--- |
-| *Cristian Yesid Jimenez Ordoñez* | [Ej: Líder Técnico / Backend & Modelado] | [@usuario-github-1] |
-| *[Nombre Integrante 2]* | [Ej: Análisis de Requisitos / Frontend] | [@usuario-github-2] |
-| *[Nombre Integrante 3]* | [Ej: Diseño UI/UX / Documentación y QA] | [@usuario-github-3] |
+| *Cristian Yesid Jimenez Ordoñez* | [Ej: Líder Técnico / Backend & Modelado] | [@felixqw12] |
+| *Andres Steven Martinez Martin* | [Ej: Análisis de Requisitos / Frontend] | [@andresmartinez243011-prog] |
+| *Juaquin Osorio* | [Ej: Diseño UI/UX / Documentación y QA] | [@usuario-github-3] |
 
 ---
 
-## 🛠️ Tecnologías y Herramientas Utilizadas
+##  Tecnologías y Herramientas Utilizadas
 
 * *Análisis y Modelado:* UML 2.5, BPMN 2.0, Draw.io, PlantUML
 * *Diseño UI/UX:* Figma
@@ -37,7 +37,7 @@ Sistema de información y plataforma web desarrollada para optimizar la gestión
 
 ---
 
-## 📂 Estructura del Repositorio
+##  Estructura del Repositorio
 
 ```text
 NIKOS-PAN/
