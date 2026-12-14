@@ -22,7 +22,7 @@ Sistema de información y plataforma web desarrollada para optimizar la gestión
 | :--- | :--- | :--- |
 | *Cristian Yesid Jimenez Ordoñez* | [Ej: Líder Técnico / Backend & Modelado] | [@felixqw12] |
 | *Andres Steven Martinez Martin* | [Ej: Análisis de Requisitos / Frontend] | [@andresmartinez243011-prog] |
-| *Juaquin Osorio* | [Ej: Diseño UI/UX / Documentación y QA] | [@usuario-github-3] |
+| *Juaquin Eduardo Osorio Caleño* | [Ej: Diseño UI/UX / Documentación y QA] | [@usuario-github-3] |
 
 ---
 
